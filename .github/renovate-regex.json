@@ -48,7 +48,7 @@
     "renovate_datasource": "github-releases",
     "renovate_depname": "weaviate/weaviate-helm",
     "renovate_versioning": "semver",
-    "sha256": "efd6631b3a9c28dd5837e68ab3befbbd99999532",
-    "version": "v17.9.0"
+    "sha256": "606e85df93c21e57f9b991ca2841cd19c29aa8da",
+    "version": "v17.9.1"
   }
 }
