@@ -3,8 +3,8 @@
     "renovate_datasource": "github-tags",
     "renovate_depname": "aws/aws-cli",
     "renovate_versioning": "semver",
-    "sha256": "35ec0702b462a4e1aba8952402cece4fb85dce5c",
-    "version": "2.43.5"
+    "sha256": "8b069677ce578ad9db91caade396796115d286bd",
+    "version": "2.43.6"
   },
   "aws_lbc": {
     "helm_repository": "https://aws.github.io/eks-charts",
